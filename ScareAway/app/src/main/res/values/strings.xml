@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Scare Away!</string>
+    <string name="notification_channel_name">Emergency mode</string>
+    <string name="notification_title">EMERGENCY MODE ACTIVE</string>
+    <string name="notification_text">Alarm and flashlight are running. Tap STOP to end.</string>
+    <string name="notification_stop">STOP</string>
+</resources>
